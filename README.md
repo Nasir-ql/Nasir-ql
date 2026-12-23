@@ -24,7 +24,7 @@ something to a ten-year-old, I don't really understand it yet.
 
 ### 🗣️ Languages
 
-Azerbaijani · Russian · English · Turkish · a little French
+Azerbaijani · Russian · English · Turkish
 
 ---
 
