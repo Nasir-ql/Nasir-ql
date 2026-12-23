@@ -1,10 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="300" viewBox="0 0 560 300" role="img" aria-label="Caspian Coastline">
-<rect x="1" y="1" width="558" height="298" rx="16" fill="#191a2e" stroke="#2a2b4a" stroke-width="2"/>
-<rect x="1" y="1" width="8" height="298" rx="4" fill="#8b8cf7"/>
-<text x="32" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#8b8cf7">Caspian Coastline</text>
-<text x="32" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#ecebff"><tspan x="32" dy="0">I measured how far Azerbaijan's shoreline</tspan><tspan x="32" dy="27">has moved as the Caspian Sea falls,</tspan><tspan x="32" dy="27">and where it is heading.</tspan></text>
-<line x1="32" y1="204" x2="528" y2="204" stroke="#2a2b4a" stroke-width="2"/>
-<text x="32" y="242" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#ff8a6b">~15 cm/yr<tspan font-size="18" font-weight="400" fill="#ecebff">  sea-level fall, last decade</tspan></text>
-<circle cx="38" cy="272" r="5" fill="#8b8cf7"/>
-<text x="52" y="278" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#9a9bc0">Sentinel-2 · Prithvi-EO-2.0 · forecasting</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-label="Caspian Coastline">
+<defs>
+<clipPath id="c"><rect x="1" y="1" width="598" height="298" rx="18"/></clipPath>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#8b8cf7"/><stop offset="1" stop-color="#ff8a6b"/></linearGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#ecebff"/></marker>
+</defs>
+<g clip-path="url(#c)">
+<rect width="600" height="300" fill="#191a2e"/>
+<rect width="600" height="6" fill="url(#g)"/>
+</g>
+<rect x="1" y="1" width="598" height="298" rx="18" fill="none" stroke="#2a2b4a" stroke-width="2"/>
+<rect x="34" y="30" width="211.2" height="24" rx="12" fill="#2a2b4a"/>
+<text x="45" y="47" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#9a9bc0">EARTH OBSERVATION · ML</text>
+<text x="34" y="96" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#ecebff">Caspian Coastline</text>
+<text x="34" y="134" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#ecebff" opacity="0.88"><tspan x="34" dy="0">How far has Azerbaijan's shore</tspan><tspan x="34" dy="29">moved as the sea falls, and</tspan><tspan x="34" dy="29">where is it heading?</tspan></text>
+<g><polyline points="420.0,40 423.0,44 425.8,48 428.0,52 429.4,56 430.0,60 429.6,64 428.3,68 426.3,72 423.6,76 420.6,80 417.6,84 414.8,88 412.4,92 410.8,96 410.0,100 410.2,104 411.3,108 413.2,112 415.8,116 418.7,120 421.8,124 424.7,128 427.1,132 428.9,136 429.9,140 429.9,144" fill="none" stroke="#9a9bc0" stroke-width="2" opacity="0.25" stroke-linecap="round"/><polyline points="454.4,40 455.7,44 456.0,48 455.4,52 453.9,56 451.7,60 448.9,64 445.9,68 442.9,72 440.1,76 438.0,80 436.5,84 436.0,88 436.4,92 437.7,96 439.8,100 442.5,104 445.5,108 448.5,112 451.3,116 453.6,120 455.2,124 456.0,128 455.8,132 454.6,136 452.7,140 450.1,144" fill="none" stroke="#9a9bc0" stroke-width="2" opacity="0.45" stroke-linecap="round"/><polyline points="481.1,40 479.4,44 477.0,48 474.2,52 471.1,56 468.1,60 465.5,64 463.5,68 462.3,72 462.0,76 462.7,80 464.2,84 466.4,88 469.2,92 472.2,96 475.3,100 478.0,104 480.1,108 481.5,112 482.0,116 481.6,120 480.2,124 478.1,128 475.4,132 472.4,136 469.4,140 466.6,144" fill="none" stroke="#9a9bc0" stroke-width="2" opacity="0.7" stroke-linecap="round"/><polyline points="499.4,40 496.3,44 493.4,48 491.0,52 489.1,56 488.2,60 488.1,64 489.0,68 490.7,72 493.1,76 496.0,80 499.0,84 502.0,88 504.6,92 506.5,96 507.7,100 508.0,104 507.3,108 505.7,112 503.5,116 500.7,120 497.6,124 494.6,128 491.9,132 489.8,136 488.5,140 488.0,144" fill="none" stroke="#8b8cf7" stroke-width="3" opacity="1.0" stroke-linecap="round"/><path d="M520 58 q 8 -6 16 0 t 16 0" fill="none" stroke="#ff8a6b" stroke-width="2.2" opacity="0.85" stroke-linecap="round"/><path d="M520 82 q 8 -6 16 0 t 16 0" fill="none" stroke="#ff8a6b" stroke-width="2.2" opacity="0.85" stroke-linecap="round"/><path d="M520 106 q 8 -6 16 0 t 16 0" fill="none" stroke="#ff8a6b" stroke-width="2.2" opacity="0.85" stroke-linecap="round"/><path d="M520 130 q 8 -6 16 0 t 16 0" fill="none" stroke="#ff8a6b" stroke-width="2.2" opacity="0.85" stroke-linecap="round"/><path d="M460 152 L504 152" stroke="#ecebff" stroke-width="1.5" marker-end="url(#ar)" opacity="0.8"/></g>
+<line x1="34" y1="214" x2="566" y2="214" stroke="#2a2b4a" stroke-width="2"/>
+<text x="34" y="252" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#ff8a6b">~15 cm/yr<tspan font-size="18" font-weight="500" fill="#ecebff">  sea-level fall, last decade</tspan></text>
+<text x="34" y="280" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#9a9bc0">Sentinel-2  ·  Prithvi-EO-2.0  ·  forecasting  ·  distillation</text>
 </svg>

@@ -1,10 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="300" viewBox="0 0 560 300" role="img" aria-label="Do Patterns Travel?">
-<rect x="1" y="1" width="558" height="298" rx="16" fill="#191a2e" stroke="#2a2b4a" stroke-width="2"/>
-<rect x="1" y="1" width="8" height="298" rx="4" fill="#8b8cf7"/>
-<text x="32" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#8b8cf7">Do Patterns Travel?</text>
-<text x="32" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#ecebff"><tspan x="32" dy="0">I tested whether models trained in nine</tspan><tspan x="32" dy="27">countries understand students in Baku,</tspan><tspan x="32" dy="27">and why the far ones miss.</tspan></text>
-<line x1="32" y1="204" x2="528" y2="204" stroke="#2a2b4a" stroke-width="2"/>
-<text x="32" y="242" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#ff8a6b">10 schools<tspan font-size="18" font-weight="400" fill="#ecebff">  fix most of a foreign model's error</tspan></text>
-<circle cx="38" cy="272" r="5" fill="#8b8cf7"/>
-<text x="52" y="278" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#9a9bc0">PISA 2022 · XGBoost · IRT · survey weights</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-label="Do Patterns Travel?">
+<defs>
+<clipPath id="c"><rect x="1" y="1" width="598" height="298" rx="18"/></clipPath>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#8b8cf7"/><stop offset="1" stop-color="#ff8a6b"/></linearGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#ecebff"/></marker>
+</defs>
+<g clip-path="url(#c)">
+<rect width="600" height="300" fill="#191a2e"/>
+<rect width="600" height="6" fill="url(#g)"/>
+</g>
+<rect x="1" y="1" width="598" height="298" rx="18" fill="none" stroke="#2a2b4a" stroke-width="2"/>
+<rect x="34" y="30" width="142.39999999999998" height="24" rx="12" fill="#2a2b4a"/>
+<text x="45" y="47" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#9a9bc0">EDUCATION · ML</text>
+<text x="34" y="96" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#ecebff">Do Patterns Travel?</text>
+<text x="34" y="134" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#ecebff" opacity="0.88"><tspan x="34" dy="0">Models trained in nine countries,</tspan><tspan x="34" dy="29">tested on students in Baku.</tspan><tspan x="34" dy="29">Why do the far ones miss?</tspan></text>
+<g><circle cx="418.0" cy="124.6" r="3" fill="#9a9bc0" opacity="0.7"/><circle cx="424.5" cy="118.3" r="3" fill="#9a9bc0" opacity="0.7"/><circle cx="431.0" cy="123.9" r="3" fill="#9a9bc0" opacity="0.7"/><circle cx="437.5" cy="114.5" r="3" fill="#9a9bc0" opacity="0.7"/><circle cx="444.0" cy="109.5" r="3" fill="#9a9bc0" opacity="0.7"/><circle cx="450.5" cy="116.2" r="3" fill="#9a9bc0" opacity="0.7"/><circle cx="457.0" cy="128.1" r="3" fill="#9a9bc0" opacity="0.7"/><circle cx="463.5" cy="122.2" r="3" fill="#9a9bc0" opacity="0.7"/><circle cx="470.0" cy="118.6" r="3" fill="#9a9bc0" opacity="0.7"/><circle cx="476.5" cy="100.8" r="3" fill="#9a9bc0" opacity="0.7"/><circle cx="483.0" cy="107.0" r="3" fill="#9a9bc0" opacity="0.7"/><circle cx="489.5" cy="97.1" r="3" fill="#9a9bc0" opacity="0.7"/><circle cx="496.0" cy="91.6" r="3" fill="#9a9bc0" opacity="0.7"/><circle cx="502.5" cy="87.2" r="3" fill="#9a9bc0" opacity="0.7"/><circle cx="509.0" cy="87.6" r="3" fill="#9a9bc0" opacity="0.7"/><circle cx="515.5" cy="105.0" r="3" fill="#9a9bc0" opacity="0.7"/><circle cx="522.0" cy="99.6" r="3" fill="#9a9bc0" opacity="0.7"/><circle cx="528.5" cy="96.4" r="3" fill="#9a9bc0" opacity="0.7"/><circle cx="535.0" cy="93.6" r="3" fill="#9a9bc0" opacity="0.7"/><circle cx="541.5" cy="74.0" r="3" fill="#9a9bc0" opacity="0.7"/><circle cx="548.0" cy="74.7" r="3" fill="#9a9bc0" opacity="0.7"/><circle cx="554.5" cy="81.0" r="3" fill="#9a9bc0" opacity="0.7"/><line x1="410" y1="136" x2="560" y2="80" stroke="#8b8cf7" stroke-width="3" stroke-linecap="round"/><line x1="410" y1="106" x2="560" y2="42" stroke="#ff8a6b" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/><path d="M530 58 L530 86" stroke="#ecebff" stroke-width="1.5" marker-end="url(#ar)" marker-start="url(#ar)" opacity="0.8"/></g>
+<line x1="34" y1="214" x2="566" y2="214" stroke="#2a2b4a" stroke-width="2"/>
+<text x="34" y="252" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#ff8a6b">10 schools<tspan font-size="18" font-weight="500" fill="#ecebff">  fix most of a foreign model's error</tspan></text>
+<text x="34" y="280" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#9a9bc0">PISA 2022  ·  XGBoost  ·  item response theory  ·  survey weights</text>
 </svg>

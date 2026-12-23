@@ -12,16 +12,15 @@
   <strong>I can't stop asking "but is that actually true?", and then I go and find the data.</strong>
 </p>
 
-## Selected Projects
+## 🔬 Selected Projects
 
 <p align="center">
   <a href="https://github.com/Nasir-ql/educational-domain-shift"><img width="49%" src="./pisa.svg" alt="Do Patterns Travel? I tested whether models trained in nine countries understand students in Baku, and why the far ones miss. 10 schools fix most of a foreign model's error. PISA 2022 · XGBoost · IRT · survey weights"></a>
   <a href="https://github.com/Nasir-ql/caspian-coast-azerbaijan"><img width="49%" src="./caspian.svg" alt="Caspian Coastline. I measured how far Azerbaijan's shoreline has moved as the Caspian Sea falls, and where it is heading. About 15 cm a year sea-level fall over the last decade. Sentinel-2 · Prithvi-EO-2.0 · forecasting"></a>
 </p>
 
-## Off GitHub
+## 🧩 Off GitHub
 
-I coach young olympiad mathematicians. Teaching taught me that if I can't explain something to a
-ten-year-old, I don't really understand it yet.
-
-**Languages:** Azerbaijani · Russian · English · Turkish
+🏆 I coach young olympiad mathematicians.<br>
+💡 Teaching taught me that if I can't explain something to a ten-year-old, I don't really understand it yet.<br>
+🌍 **Languages:** 🇦🇿 Azerbaijani · 🇷🇺 Russian · 🇬🇧 English · 🇹🇷 Turkish
