@@ -15,8 +15,8 @@
 ## 🔬 Selected Projects
 
 <p align="center">
-  <a href="https://github.com/Nasir-ql/educational-domain-shift"><img width="49%" src="./pisa.svg" alt="Do Patterns Travel? I tested whether models trained in nine countries understand students in Baku, and why the far ones miss. 10 schools fix most of a foreign model's error. PISA 2022 · XGBoost · IRT · survey weights"></a>
-  <a href="https://github.com/Nasir-ql/caspian-coast-azerbaijan"><img width="49%" src="./caspian.svg" alt="Caspian Coastline. I measured how far Azerbaijan's shoreline has moved as the Caspian Sea falls, and where it is heading. About 15 cm a year sea-level fall over the last decade. Sentinel-2 · Prithvi-EO-2.0 · forecasting"></a>
+  <a href="https://github.com/Nasir-ql/educational-domain-shift"><img width="49%" src="./pisa-card.svg" alt="Do Patterns Travel? I tested whether models trained in nine countries understand students in Baku, and why the far ones miss. 10 schools fix most of a foreign model's error. PISA 2022 · XGBoost · IRT · survey weights"></a>
+  <a href="https://github.com/Nasir-ql/caspian-coast-azerbaijan"><img width="49%" src="./caspian-card.svg" alt="Caspian Coastline. I measured how far Azerbaijan's shoreline has moved as the Caspian Sea falls, and where it is heading. About 15 cm a year sea-level fall over the last decade. Sentinel-2 · Prithvi-EO-2.0 · forecasting"></a>
 </p>
 
 ## 🧩 Off GitHub
