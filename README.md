@@ -1,31 +1,27 @@
-# Hi, I'm Nasir 👋
+<p align="center">
+  <img src="./header.svg" width="100%" alt="Nasir Galandarli · Data Science &amp; Machine Learning">
+</p>
 
-I'm an IT student in Baku who can't stop asking *"but is that actually true?"* and then going to find
-the data. I study Information Technologies at UNEC and teach olympiad mathematics to kids.
+<p align="center">
+  <a href="https://www.linkedin.com/in/nasirgalandar/"><img src="https://img.shields.io/badge/LinkedIn-191a2e?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:galandarlinasir88@gmail.com"><img src="https://img.shields.io/badge/Email-191a2e?style=for-the-badge" alt="Email"></a>
+</p>
 
-### 🌍 Questions I've been chasing
+<p align="center">
+  Final-year BSc student in Information Technologies · UNEC, Baku<br>
+  <strong>I can't stop asking "but is that actually true?", and then I go and find the data.</strong>
+</p>
 
-- If a model learns how students succeed in Finland, does it understand students in Baku?
-- Everyone in Azerbaijan says the Caspian Sea is retreating. By how much, exactly, and where is the shore going?
-- When is a big, fancy AI model worth it, and when does a simple one quietly win?
+## Selected Projects
 
-*(The answers are in my repositories, and some of them surprised me.)*
+<p align="center">
+  <a href="https://github.com/Nasir-ql/educational-domain-shift"><img width="49%" src="./pisa.svg" alt="Do Patterns Travel? I tested whether models trained in nine countries understand students in Baku, and why the far ones miss. 10 schools fix most of a foreign model's error. PISA 2022 · XGBoost · IRT · survey weights"></a>
+  <a href="https://github.com/Nasir-ql/caspian-coast-azerbaijan"><img width="49%" src="./caspian.svg" alt="Caspian Coastline. I measured how far Azerbaijan's shoreline has moved as the Caspian Sea falls, and where it is heading. About 15 cm a year sea-level fall over the last decade. Sentinel-2 · Prithvi-EO-2.0 · forecasting"></a>
+</p>
 
-### 🧭 How I like to work
+## Off GitHub
 
-- **Write the hypothesis down first**, then look at the data, then say honestly which guesses were wrong.
-- **Start simple.** A model with two numbers has beaten a complicated one more often than I expected.
-- **Use data from home.** Most datasets are about other places; I want to know what they say about mine.
+I coach young olympiad mathematicians. Teaching taught me that if I can't explain something to a
+ten-year-old, I don't really understand it yet.
 
-### 🧮 Off GitHub
-
-I coach young olympiad mathematicians. Teaching taught me that if I can't explain
-something to a ten-year-old, I don't really understand it yet.
-
-### 🗣️ Languages
-
-Azerbaijani · Russian · English · Turkish
-
----
-
-📫 [LinkedIn](https://www.linkedin.com/in/nasirgalandar/) · galandarlinasir88@gmail.com
+**Languages:** Azerbaijani · Russian · English · Turkish

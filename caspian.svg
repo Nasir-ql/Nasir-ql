@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="300" viewBox="0 0 560 300" role="img" aria-label="Caspian Coastline">
+<rect x="1" y="1" width="558" height="298" rx="16" fill="#191a2e" stroke="#2a2b4a" stroke-width="2"/>
+<rect x="1" y="1" width="8" height="298" rx="4" fill="#8b8cf7"/>
+<text x="32" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#8b8cf7">Caspian Coastline</text>
+<text x="32" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#ecebff"><tspan x="32" dy="0">I measured how far Azerbaijan's shoreline</tspan><tspan x="32" dy="27">has moved as the Caspian Sea falls,</tspan><tspan x="32" dy="27">and where it is heading.</tspan></text>
+<line x1="32" y1="204" x2="528" y2="204" stroke="#2a2b4a" stroke-width="2"/>
+<text x="32" y="242" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#ff8a6b">~15 cm/yr<tspan font-size="18" font-weight="400" fill="#ecebff">  sea-level fall, last decade</tspan></text>
+<circle cx="38" cy="272" r="5" fill="#8b8cf7"/>
+<text x="52" y="278" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#9a9bc0">Sentinel-2 · Prithvi-EO-2.0 · forecasting</text>
+</svg>
